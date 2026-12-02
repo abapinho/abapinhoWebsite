@@ -35,6 +35,8 @@ Após algumas iterações, poderás chegar ao ponto em que boa parte desse códi
 
 Acima de tudo, o importante é adoptar a disciplina de nunca deixar passar a oportunidade de isolar e modernizar as partes do código legado que têm de ser modificadas. A cada alteração deves sempre tentar que o código fique melhor do que estava antes.
 
+Obrigado Robin Panneels por me apresentares este conceito.
+
 Obrigado Peter Woodard pela [foto][2].
 
 O Abapinho saúda-vos.
