@@ -36,7 +36,9 @@ After a few iterations, you may reach the point where a good part of that code i
 
 Above all, what matters is adopting the discipline of never missing the opportunity to isolate and modernize the parts of the legacy code that you have to modify. With every change, always try to leave the code better than you found it.
 
-Obrigado Peter Woodard pela [foto][2].
+Thank you Robin Panneels for introducing me to this concept.
+
+Thank you Peter Woodard for the [photo][2].
 
 Greetings from Abapinho.
 
